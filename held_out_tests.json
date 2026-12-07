@@ -1,0 +1,27 @@
+[
+  {
+    "id": "H01",
+    "message": "A chemical container is leaking in the lab; please help immediately.",
+    "expected_category": "laboratory"
+  },
+  {
+    "id": "H02",
+    "message": "I need an official transcript for an internship application.",
+    "expected_category": "administrative"
+  },
+  {
+    "id": "H03",
+    "message": "The learning portal says my account is locked.",
+    "expected_category": "technical_support"
+  },
+  {
+    "id": "H04",
+    "message": "Can someone clarify the grading criteria for project evaluation?",
+    "expected_category": "academic"
+  },
+  {
+    "id": "H05",
+    "message": "The laboratory apparatus is producing smoke.",
+    "expected_category": "laboratory"
+  }
+]

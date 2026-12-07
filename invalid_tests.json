@@ -1,0 +1,56 @@
+[
+  {
+    "name": "empty response",
+    "raw": ""
+  },
+  {
+    "name": "malformed JSON",
+    "raw": "{category: academic"
+  },
+  {
+    "name": "invalid category",
+    "raw": {
+      "category": "finance",
+      "priority": "low",
+      "response": "Routed.",
+      "confidence": 0.8
+    }
+  },
+  {
+    "name": "empty response text",
+    "raw": {
+      "category": "academic",
+      "priority": "low",
+      "response": " ",
+      "confidence": 0.8
+    }
+  },
+  {
+    "name": "invalid priority",
+    "raw": {
+      "category": "academic",
+      "priority": "urgent",
+      "response": "Routed.",
+      "confidence": 0.8
+    }
+  },
+  {
+    "name": "confidence out of range",
+    "raw": {
+      "category": "academic",
+      "priority": "low",
+      "response": "Routed.",
+      "confidence": 1.5
+    }
+  },
+  {
+    "name": "extra key",
+    "raw": {
+      "category": "academic",
+      "priority": "low",
+      "response": "Routed.",
+      "confidence": 0.8,
+      "student_id": "123"
+    }
+  }
+]

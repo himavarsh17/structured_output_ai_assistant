@@ -1,0 +1,82 @@
+[
+  {
+    "id": "T01",
+    "message": "I need help with my mathematics assignment.",
+    "expected_category": "academic"
+  },
+  {
+    "id": "T02",
+    "message": "When will the semester examination results be published?",
+    "expected_category": "academic"
+  },
+  {
+    "id": "T03",
+    "message": "My attendance is not updated for the database course.",
+    "expected_category": "academic"
+  },
+  {
+    "id": "T04",
+    "message": "Please explain the syllabus for the next semester.",
+    "expected_category": "academic"
+  },
+  {
+    "id": "T05",
+    "message": "I have not received my tuition fee receipt.",
+    "expected_category": "administrative"
+  },
+  {
+    "id": "T06",
+    "message": "How can I apply for a scholarship?",
+    "expected_category": "administrative"
+  },
+  {
+    "id": "T07",
+    "message": "I need a bonafide certificate from the college office.",
+    "expected_category": "administrative"
+  },
+  {
+    "id": "T08",
+    "message": "My student ID card is lost. How do I get a replacement?",
+    "expected_category": "administrative"
+  },
+  {
+    "id": "T09",
+    "message": "The campus Wi-Fi keeps disconnecting.",
+    "expected_category": "technical_support"
+  },
+  {
+    "id": "T10",
+    "message": "I cannot log in to the student portal.",
+    "expected_category": "technical_support"
+  },
+  {
+    "id": "T11",
+    "message": "The lab computer software crashes when I open it.",
+    "expected_category": "technical_support"
+  },
+  {
+    "id": "T12",
+    "message": "My laptop cannot connect to the college network.",
+    "expected_category": "technical_support"
+  },
+  {
+    "id": "T13",
+    "message": "The chemistry laboratory microscope is not working.",
+    "expected_category": "laboratory"
+  },
+  {
+    "id": "T14",
+    "message": "I need to submit my physics lab record.",
+    "expected_category": "laboratory"
+  },
+  {
+    "id": "T15",
+    "message": "The circuit kit equipment is damaged in our lab.",
+    "expected_category": "laboratory"
+  },
+  {
+    "id": "T16",
+    "message": "There is a safety hazard near the laboratory experiment bench.",
+    "expected_category": "laboratory"
+  }
+]

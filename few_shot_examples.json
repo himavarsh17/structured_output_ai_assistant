@@ -1,0 +1,29 @@
+[
+  {
+    "input": "I need help understanding the calculus assignment due next week.",
+    "output": {
+      "category": "academic",
+      "priority": "medium",
+      "response": "Your academic query has been routed to the academic support team.",
+      "confidence": 0.96
+    }
+  },
+  {
+    "input": "My tuition fee receipt is missing from the student portal.",
+    "output": {
+      "category": "administrative",
+      "priority": "medium",
+      "response": "Your administrative request has been routed to the student office.",
+      "confidence": 0.95
+    }
+  },
+  {
+    "input": "The campus Wi-Fi keeps disconnecting on my laptop.",
+    "output": {
+      "category": "technical_support",
+      "priority": "medium",
+      "response": "Your technical issue has been routed to IT support.",
+      "confidence": 0.94
+    }
+  }
+]
